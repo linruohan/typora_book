@@ -4,22 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "24737eb0bd685ce7",
+        "id": "92c468899bf7baad",
         "type": "tabs",
         "children": [
           {
-            "id": "bfbba225b0781012",
+            "id": "744118e3700a999b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nvdia免费ai使用.md",
+                "file": "Vue3_vite_Ts_pinia_实战_源码_全栈/4_vue的ref_reactive_to全家桶.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Nvdia免费ai使用"
+              "title": "4_vue的ref_reactive_to全家桶"
             }
           }
         ]
@@ -97,7 +97,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Nvdia免费ai使用.md",
+                "file": "Vue3_vite_Ts_pinia_实战_源码_全栈/4_vue的ref_reactive_to全家桶.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -129,8 +129,16 @@
       "bases:新建数据库": false
     }
   },
-  "active": "bfbba225b0781012",
+  "active": "744118e3700a999b",
   "lastOpenFiles": [
+    "Vue3_vite_Ts_pinia_实战_源码_全栈/2_vue配置环境.md",
+    "【Shell】sh执行脚本报错Syntax error “(“ unexpected.md",
+    "3D Max学习/imgs/image-20201212210913199.png",
+    "3D Max学习/imgs/image-20201208233058679.png",
+    "3D Max学习/imgs/image-20201208225704430.png",
+    "3D Max学习/3d max基础.md",
+    "ollama本地模型部署.md",
+    "Nvdia免费ai使用.md",
     "个人工作台方案.md",
     "scoop使用说明.md",
     "Planify_TODOist工具.md",
@@ -152,9 +160,6 @@
     "imgs/windows_reminder-10.png",
     "imgs/windows_reminder-9.png",
     "imgs/windows_reminder-8.png",
-    "imgs/windows_reminder-7.png",
-    "imgs/windows_reminder-6.png",
-    "imgs/windows_reminder-5.png",
     "windows命令行补全.md",
     "0-知识库/11-JavaScript/69-标准对象.md",
     "天气.md",
@@ -162,11 +167,6 @@
     "wsl_arch_2025md.md",
     "在WSL2中安装ArchLinux.md",
     "clink使用教程.md",
-    "Nvdia免费ai使用.md",
-    "Arch安装niri.md",
-    "上古卷轴5秘籍.md",
-    "本地大模型推荐.md",
-    "ollama本地模型部署.md",
     "assets/flutter环境搭建.assets",
     "assets",
     "assets/Msys2使用windows环境变量.assets",

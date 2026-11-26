@@ -140,15 +140,15 @@
     "expandedKeys": []
   },
   "ollama本地模型部署.md": {
-    "scroll": 54.6662279095566,
+    "scroll": 242.5261,
     "cursor": {
       "from": {
-        "line": 26,
-        "ch": 11
+        "line": 247,
+        "ch": 135
       },
       "to": {
-        "line": 26,
-        "ch": 11
+        "line": 247,
+        "ch": 135
       }
     },
     "expandedKeys": []
@@ -490,7 +490,7 @@
     "expandedKeys": []
   },
   "Nvdia免费ai使用.md": {
-    "scroll": 65.8211,
+    "scroll": 78.85437013937948,
     "cursor": {
       "from": {
         "line": 84,
@@ -750,5 +750,27 @@
       }
     },
     "scroll": 75.539
+  },
+  "3D Max学习/3d max基础.md": {
+    "scroll": 0
+  },
+  "【Shell】sh执行脚本报错Syntax error “(“ unexpected.md": {
+    "cursor": {
+      "from": {
+        "line": 18,
+        "ch": 11
+      },
+      "to": {
+        "line": 18,
+        "ch": 11
+      }
+    },
+    "scroll": 5.6385963841488485
+  },
+  "Vue3_vite_Ts_pinia_实战_源码_全栈/2_vue配置环境.md": {
+    "scroll": 0
+  },
+  "Vue3_vite_Ts_pinia_实战_源码_全栈/4_vue的ref_reactive_to全家桶.md": {
+    "scroll": 29.84166663989686
   }
 }

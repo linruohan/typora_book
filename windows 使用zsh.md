@@ -1,8 +1,8 @@
-# windows 使用zsh
+# 1 windows 使用zsh
 
 [toc]
 
-## git bash使用zsh.exe
+## 1.1 git bash使用zsh.exe
 
 ```
 https://packages.msys2.org/package/zsh?repo=msys&variant=x86_64
